@@ -1,0 +1,6 @@
+
+pdfplumber
+mysql-connector-python
+pandas
+python-dotenv
+reportlab
